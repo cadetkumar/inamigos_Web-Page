@@ -4,8 +4,6 @@ A modern, responsive NGO awareness website built using pure HTML and CSS.
 
 ## 🌍 Live Demo
 
-Add your deployed link here after deployment:
-
 👉 [Live Website](https://cadetkumar.github.io/inamigos_Web-Page/)
 
 ---
